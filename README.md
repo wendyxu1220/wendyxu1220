@@ -38,13 +38,12 @@ Source code is maintained privately in accordance with course-sharing considerat
 - Used exploratory visualization, Welch two-sample t-tests, and confidence intervals to compare in-state and out-of-state tuition.
 - Analyzed 3,662 institutions after data preparation as part of a team research project.
 
-### BMW Sales Data Dashboard
+### [BMW Sales Data Dashboard](https://github.com/wendyxu1220/bmw-sales-data-dashboard)
 *Python · Flask · Data Visualization*
 
 - Built a web application for exploring 1,000 automotive sales records through HTML tables, JSON endpoints, and dynamic charts.
 - Implemented a donation-link A/B testing demonstration, email-format validation, and API rate limiting.
 
-Source code is maintained privately in accordance with course-sharing considerations.
 
 ### [South Dakota Housing Market Analysis](https://github.com/wendyxu1220/south-dakota-housing-analysis)
 *Python · pandas · Time-Series Data*
